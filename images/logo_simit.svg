@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="simitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5b041"/>
+      <stop offset="35%" stop-color="#d35400"/>
+      <stop offset="70%" stop-color="#a04000"/>
+      <stop offset="100%" stop-color="#e67e22"/>
+    </linearGradient>
+    <filter id="simitShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  
+  <!-- Outer Dough Ring with Braided Simit Look -->
+  <g filter="url(#simitShadow)">
+    <path d="M 50,8 A 42,42 0 1 0 50,92 A 42,42 0 1 0 50,8 Z M 50,26 A 24,24 0 1 1 50,74 A 24,24 0 1 1 50,26 Z" fill="url(#simitGrad)" fill-rule="evenodd"/>
+    
+    <!-- Twist Braids & Cracks -->
+    <path d="M 45,9 Q 50,17 55,25" stroke="#6e2c00" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.65"/>
+    <path d="M 72,16 Q 67,26 69,37" stroke="#6e2c00" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.65"/>
+    <path d="M 90,45 Q 81,49 73,54" stroke="#6e2c00" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.65"/>
+    <path d="M 81,72 Q 72,68 61,71" stroke="#6e2c00" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.65"/>
+    <path d="M 52,91 Q 48,82 43,73" stroke="#6e2c00" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.65"/>
+    <path d="M 21,79 Q 27,70 29,59" stroke="#6e2c00" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.65"/>
+    <path d="M 9,50 Q 19,47 26,42" stroke="#6e2c00" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.65"/>
+    <path d="M 20,21 Q 29,27 39,28" stroke="#6e2c00" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.65"/>
+
+    <!-- White / Golden Sesame Seeds -->
+    <ellipse cx="48" cy="16" rx="1.6" ry="3.6" transform="rotate(25 48 16)" fill="#fffef0"/>
+    <ellipse cx="59" cy="14" rx="1.6" ry="3.6" transform="rotate(-15 59 14)" fill="#fffef0"/>
+    <ellipse cx="70" cy="21" rx="1.6" ry="3.6" transform="rotate(45 70 21)" fill="#fffef0"/>
+    <ellipse cx="80" cy="32" rx="1.6" ry="3.6" transform="rotate(60 80 32)" fill="#fffef0"/>
+    <ellipse cx="85" cy="45" rx="1.6" ry="3.6" transform="rotate(10 85 45)" fill="#fffef0"/>
+    <ellipse cx="84" cy="59" rx="1.6" ry="3.6" transform="rotate(-30 84 59)" fill="#fffef0"/>
+    <ellipse cx="76" cy="72" rx="1.6" ry="3.6" transform="rotate(40 76 72)" fill="#fffef0"/>
+    <ellipse cx="64" cy="81" rx="1.6" ry="3.6" transform="rotate(-65 64 81)" fill="#fffef0"/>
+    <ellipse cx="49" cy="84" rx="1.6" ry="3.6" transform="rotate(15 49 84)" fill="#fffef0"/>
+    <ellipse cx="35" cy="82" rx="1.6" ry="3.6" transform="rotate(-40 35 82)" fill="#fffef0"/>
+    <ellipse cx="23" cy="74" rx="1.6" ry="3.6" transform="rotate(55 23 74)" fill="#fffef0"/>
+    <ellipse cx="15" cy="60" rx="1.6" ry="3.6" transform="rotate(-10 15 60)" fill="#fffef0"/>
+    <ellipse cx="14" cy="45" rx="1.6" ry="3.6" transform="rotate(30 14 45)" fill="#fffef0"/>
+    <ellipse cx="22" cy="31" rx="1.6" ry="3.6" transform="rotate(-45 22 31)" fill="#fffef0"/>
+    <ellipse cx="34" cy="18" rx="1.6" ry="3.6" transform="rotate(70 34 18)" fill="#fffef0"/>
+    
+    <!-- Inner Sesame Layer -->
+    <ellipse cx="53" cy="21" rx="1.3" ry="3.0" transform="rotate(40 53 21)" fill="#ffeaa7"/>
+    <ellipse cx="75" cy="38" rx="1.3" ry="3.0" transform="rotate(-20 75 38)" fill="#ffeaa7"/>
+    <ellipse cx="78" cy="64" rx="1.3" ry="3.0" transform="rotate(65 78 64)" fill="#ffeaa7"/>
+    <ellipse cx="41" cy="77" rx="1.3" ry="3.0" transform="rotate(-15 41 77)" fill="#ffeaa7"/>
+    <ellipse cx="24" cy="51" rx="1.3" ry="3.0" transform="rotate(80 24 51)" fill="#ffeaa7"/>
+    <ellipse cx="32" cy="25" rx="1.3" ry="3.0" transform="rotate(-35 32 25)" fill="#ffeaa7"/>
+  </g>
+</svg>

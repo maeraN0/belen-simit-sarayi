@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belen Simit Sarayı</title>
+  <meta name="description" content="Belen Simit Sarayı - Hatay Belen'de 7/24 dumanı üstünde taş fırın simitleri, nefis çorbalar, Hatay döner, unlu mamüller, serpme kahvaltı ve ferah açık hava oturma alanı. Puan: 4.3 ⭐ (515+ Yorum). Fiyat: ₺1–200. Tel: 0535 407 75 67">
+  <meta name="keywords" content="Belen Simit Sarayı, Belen Kahvaltı, Hatay serpme kahvaltı, Belen simit, Belen kahvaltı restoranı, Belen açık hava kahvaltı">
+  
+  <!-- Favicon Standards for Google Search & Browsers -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/logo-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="icon" type="image/svg+xml" href="images/logo_simit.svg">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://belensimitsarayi.com.tr/">
+  <meta property="og:title" content="Belen Simit Sarayı - Hatay Belen 7/24 Taş Fırın & Kahvaltı">
+  <meta property="og:description" content="Hatay Belen'de 7/24 dumanı üstünde taş fırın simitleri, nefis çorbalar, Hatay döner, unlu mamüller, serpme kahvaltı. Puan: 4.3 ⭐ (515+ Yorum). Tel: 0535 407 75 67">
+  <meta property="og:image" content="https://belensimitsarayi.com.tr/images/logo_simit_share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Belen Simit Sarayı">
+
+  <!-- Schema.org Structural Data for Google Search Logo & Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Belen Simit Sarayı",
+    "image": "https://belensimitsarayi.com.tr/images/simit_sarayi_aksam.jpeg",
+    "logo": "https://belensimitsarayi.com.tr/images/logo-192.png",
+    "@id": "https://belensimitsarayi.com.tr/#bakery",
+    "url": "https://belensimitsarayi.com.tr/",
+    "telephone": "+905354077567",
+    "priceRange": "₺1 - ₺200",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "E-5 Karayolu Üzeri Muhlisali Mahallesi, Mareşal Çakmak Caddesi No:12",
+      "addressLocality": "Belen",
+      "addressRegion": "Hatay",
+      "postalCode": "31350",
+      "addressCountry": "TR"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.3",
+      "reviewCount": "515"
+    }
+  }
+  </script>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- WebGL 3D Particle Background Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Semi-Transparent Dynamic Parallax Background Image Layer -->
+  <div class="parallax-bg-wrapper">
+    <img id="parallax-bg" class="parallax-bg-img" src="images/simit_sarayi_aksam.jpeg" alt="Belen Simit Sarayı Arka Plan Fotoğrafı">
+    <div class="bg-overlay-gradient"></div>
+  </div>
+
+  <!-- GLASSMORPHIC NAVIGATION BAR -->
+  <nav class="navbar" id="navbar">
+    <a href="#anasayfa" class="brand-logo">
+      <div class="logo-icon-3d">
+        <img src="images/logo_simit.svg" alt="Belen Simit Sarayı Logo">
+      </div>
+      <div class="brand-text-wrap">
+        <span class="brand-name">Belen Simit Sarayı</span>
+        <span class="brand-tag">🥨 SİMİDİN KALBİ BELEN 🥨</span>
+      </div>
+    </a>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#anasayfa" class="nav-link active">Ana Sayfa</a></li>
+      <li><a href="#hizmetler" class="nav-link">Özellikler</a></li>
+      <li><a href="#menu" class="nav-link">Menü</a></li>
+      <li><a href="#galeri" class="nav-link">Galeri</a></li>
+      <li><a href="#yorumlar" class="nav-link">Yorumlar (4.3★)</a></li>
+      <li><a href="#iletisim" class="nav-link">İletişim</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <div class="status-badge" title="Çalışma Saatleri: 7 Gün 24 Saat Kesintisiz AÇIK">
+        <span class="pulse-dot"></span> 7/24 AÇIK
+      </div>
+      <a href="tel:05354077567" class="btn-primary-3d nav-call-btn" title="0535 407 75 67">
+        <i class="fa-solid fa-phone"></i> <span class="phone-text">0535 407 75 67</span>
+      </a>
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Menüyü Aç"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer Backdrop Overlay -->
+  <div class="mobile-drawer-overlay" id="mobile-overlay"></div>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section" id="anasayfa">
+    <div class="container">
+      <div class="hero-grid">
+        
+        <div class="hero-content">
+          <div class="hero-badge-group">
+            <div class="rating-pill" style="background: linear-gradient(135deg, rgba(243, 156, 18, 0.25), rgba(230, 126, 34, 0.2)); border: 1px solid var(--glass-border-glow); color: var(--primary-glow); font-weight: 800;">
+              🥨 Simidin Kalbi Belen 🥨
+            </div>
+            <div class="rating-pill">
+              <i class="fa-solid fa-star"></i> 4.3 Puan (515+ Google Yorumu)
+            </div>
+            <div class="price-pill">
+              <i class="fa-solid fa-turkish-lira-sign"></i> ₺1 – ₺200 Kişi Başı
+            </div>
+          </div>
+
+          <h1 class="hero-title">
+            Hatay Belen’in Meşhur <span class="gold-gradient-text">Simit & Lezzet Durağı</span>
+          </h1>
+
+          <div class="hero-story-text">
+            <p>
+              <strong>2005 yılında başlayan bu lezzet ve esnaflık yolculuğumuzda</strong>, geleneksel tatları ilk günkü özen ve samimiyetle sofranıza taşımaya devam ediyoruz. Belen Simit Sarayı olarak, yılların getirdiği ustalık ve köklü esnaflık kültürümüzü her ürünümüzde yaşatmayı ilke edindik.
+            </p>
+            <p>
+              Güne sıcacık ve çıtır bir başlangıç yapmak isteyenlerin vazgeçilmezi olan meşhur <strong>tereyağlı simidimiz</strong>, ustalıkla demlenmiş çorbamız ve damaklarda iz bırakan <strong>tereyağlı mercimek çorbamız</strong> ile güne lezzetli bir ara vermenizi sağlıyoruz. Şifa ve lezzeti bir arada sunan geleneksel <strong>kelle paça çorbamız</strong> ise ustanın el emeğini ve doğallığını tam anlamıyla sofranıza yansıtıyor.
+            </p>
+            <p>
+              Yöresel mirasımıza sahip çıkmanın gururuyla, bölgenin eşsiz lezzetlerinden biri olan <strong>tarihi nohut mayalı kahke</strong> ve geleneksel tarifiyle hazırladığımız <strong>Hatay kömbesini</strong> en özgün haliyle sunuyoruz. Buram buram lezzet ve gelenek kokan tüm ürünlerimizde, kaliteden ve tazelikten ödün vermeden çalışıyoruz.
+            </p>
+            <p>
+              <strong>2005’ten bu yana süregelen bu tutku</strong>, yalnızca bir üretim süreci değil; siz değerli misafirlerimizle kurduğumuz güçlü bir gönül bağıdır. Dün olduğu gibi bugün de usta ellerin emeğini, geleneksel lezzetleri ve gerçek esnaflık sıcaklığını sizlerle buluşturmaktan mutluluk duyuyoruz.
+            </p>
+          </div>
+
+          <div class="hero-buttons">
+            <a href="#menu" class="btn-primary-3d">
+              <i class="fa-solid fa-utensils"></i> Menümüzü İncele
+            </a>
+            <a href="https://maps.google.com/?q=Belen+Simit+Sar%C4%B1%C4%B1+Kahvalt%C4%B1,+Muhlisali,+E91,+31350+Belen/Hatay" target="_blank" rel="noopener" class="btn-secondary-3d">
+              <i class="fa-solid fa-location-arrow"></i> Yol Tarifi Al
+            </a>
+            <a href="https://wa.me/905354077567?text=Merhaba,%20Belen%20Simit%20Sarayi%20Kahvalti%20bilgisi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn-secondary-3d" style="border-color: #2ecc71; color: #2ecc71;">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual-3d">
+          <div class="main-visual-card glass-card-3d">
+            <img src="images/simit_sarayi_aksam.jpeg" alt="Belen Simit Sarayı Akşam Dış Görünümü" class="hero-main-photo">
+          </div>
+
+          <div class="floating-card-1 glass-card-3d">
+            <div class="float-icon"><i class="fa-solid fa-clock"></i></div>
+            <div class="float-content">
+              <div class="float-title">7/24 Kesintisiz Hizmet</div>
+              <div class="float-sub">Gece & Gündüz Sıcak Taş Fırın</div>
+            </div>
+          </div>
+
+          <div class="floating-card-2 glass-card-3d">
+            <div class="float-icon"><i class="fa-solid fa-star"></i></div>
+            <div class="float-content">
+              <div class="float-title">4.3 Yıldız / 515+ Yorum</div>
+              <div class="float-sub">Hatay'ın En Beğenilen Fırını</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES & SERVICES SECTION -->
+  <section id="hizmetler">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Neden Belen Simit Sarayı?</span>
+        <h2 class="section-title">Taş Fırın Sıcaklığı & Zengin Lezzetler</h2>
+        <p class="section-subtitle">2005'ten beri Hatay Belen'de değişmeyen kalite, usta eller ve gerçek esnaflık anlayışı.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card glass-card-3d">
+          <div class="service-icon-box"><i class="fa-solid fa-fire"></i></div>
+          <h3 class="service-title">Meşhur Taş Fırın Simiti</h3>
+          <p class="service-desc">Odun ateşinde, geleneksel yöntemlerle pişen bol susamlı, çıtır çıtır ve dumanı üstünde tereyağlı meşhur simitlerimiz.</p>
+        </div>
+
+        <div class="service-card glass-card-3d">
+          <div class="service-icon-box"><i class="fa-solid fa-bowl-food"></i></div>
+          <h3 class="service-title">Sıcak Çorbalar & Paça</h3>
+          <p class="service-desc">Günün her saati dumanı üstünde tereyağlı mercimek çorbası ve şifa kaynağı geleneksel kelle paça çorbası.</p>
+        </div>
+
+        <div class="service-card glass-card-3d">
+          <div class="service-icon-box"><i class="fa-solid fa-clock-rotate-left"></i></div>
+          <h3 class="service-title">7/24 Kesintisiz Açık</h3>
+          <p class="service-desc">Günün her saati, gece veya gündüz, yolculuk molalarınızda taptaze sıcacık lezzetlerle 7/24 hizmetinizdeyiz.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIGITAL MENU PROMO SECTION -->
+  <section id="menu">
+    <div class="container">
+      <div class="menu-promo-card glass-card-3d">
+        <span class="section-badge"><i class="fa-solid fa-book-open"></i> Dijital Fiyat Listesi</span>
+        <h2 class="section-title">Tüm Menümüzü & Fiyatlarımızı İnceleyin</h2>
+        <p class="section-subtitle">Fırın ürünleri, serpme kahvaltılıklar, çorbalar, Hatay döner ve içeceklerimizi detaylı inceleyin.</p>
+        
+        <div class="menu-promo-buttons">
+          <a href="menu.html" class="btn-primary-3d">
+            <i class="fa-solid fa-utensils"></i> Menüyü Aç
+          </a>
+          <button class="btn-secondary-3d" id="btn-open-qr-modal">
+            <i class="fa-solid fa-qrcode"></i> Masa Karekodunu Gör / İndir
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY SECTION -->
+  <section id="galeri">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge"><i class="fa-solid fa-camera"></i> Fotoğraf Galerisi</span>
+        <h2 class="section-title">Mekânımız ve Sıcak Fırınımızdan Kareler</h2>
+        <p class="section-subtitle">Göz atmak istediğiniz fotoğrafın üzerine tıklayarak büyütebilirsiniz.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Top 3 Featured Venue Photos (Initially Visible) -->
+        <div class="gallery-item glass-card-3d">
+          <img src="images/simit_sarayi_aksam.jpeg" alt="Belen Simit Sarayı Akşam Dış Görünümü" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">Belen Simit Sarayı</div>
+            <div class="gallery-sub">7/24 Açık Gece & Gündüz Hizmetinizde</div>
+          </div>
+        </div>
+
+        <div class="gallery-item glass-card-3d">
+          <img src="images/galeri_corbasi_icilir.jpg" alt="Çorbası İçilir Ferah Salon Oturma Alanı" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">Çorbası İçilir Salonu</div>
+            <div class="gallery-sub">Ferah & Konforlu Kapalı Oturma Alanı</div>
+          </div>
+        </div>
+
+        <div class="gallery-item glass-card-3d">
+          <img src="images/galeri_kelleci_kemal.jpg" alt="Kelleci Kemal Özel Oturma Alanı" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">Kelleci Kemal Salonu</div>
+            <div class="gallery-sub">Şifalı Paça ve Çorba Durağı</div>
+          </div>
+        </div>
+
+        <!-- Hidden Photos (Revealed on Click) -->
+        <div class="gallery-item glass-card-3d gallery-item-hidden">
+          <img src="images/galeri_sicak_susamli_orgu_simit.jpg" alt="Fırından Yeni Çıkan Sıcak Susamlı Örgü Simitler" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">Fırından Sıcak Örgü Simitler</div>
+            <div class="gallery-sub">Tepside Bol Susamlı, Çıtır & Dumanı Üstünde</div>
+          </div>
+        </div>
+
+        <div class="gallery-item glass-card-3d gallery-item-hidden">
+          <img src="images/galeri_firindan_taze_hatay_kombesi.jpg" alt="Fırından Yeni Çıkan Geleneksel Hatay Kömbeleri" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">Tepside Taze Hatay Kömbesi</div>
+            <div class="gallery-sub">Özel Baharatlı Geleneksel Hatay Lezzeti</div>
+          </div>
+        </div>
+
+        <div class="gallery-item glass-card-3d gallery-item-hidden">
+          <img src="images/galeri_sicak_corba_bakir_tabak.jpg" alt="Bakır Kasede Sıcak Çorba, Taze Ekmek ve Meze Tabağı" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">Bakır Kasede Şifa Çorbası</div>
+            <div class="gallery-sub">Sıcak Paça ve Çorba, Taze Ekmek ve Yeşillikler</div>
+          </div>
+        </div>
+
+        <div class="gallery-item glass-card-3d gallery-item-hidden">
+          <img src="images/galeri_citir_simit_borek.jpg" alt="Fırından Yeni Çıkan Çıtır Simit ve Börekler" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">Taş Fırın Simit & Börekler</div>
+            <div class="gallery-sub">Fırından Yeni Çıkan Sıcak ve Çıtır Lezzetler</div>
+          </div>
+        </div>
+
+        <div class="gallery-item glass-card-3d gallery-item-hidden">
+          <img src="images/galeri_hatay_doner_tabak.jpg" alt="Özel Hatay Döner Porsiyon & Meze Tabağı" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">Hatay Döner & Meze Tabağı</div>
+            <div class="gallery-sub">Özel Soslu Döner, Salata ve Çıtır Lavaş</div>
+          </div>
+        </div>
+
+        <div class="gallery-item glass-card-3d gallery-item-hidden">
+          <img src="images/galeri_firindan_mini_pizza.jpg" alt="Tepside Fırından Yeni Çıkan Sıcak Mini Pizzalar" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">Fırından Sıcak Mini Pizzalar</div>
+            <div class="gallery-sub">Zeytinli, Biberli & Susamlı Özel Hamur İşi</div>
+          </div>
+        </div>
+
+        <div class="gallery-item glass-card-3d gallery-item-hidden">
+          <img src="images/galeri_firin_susamli_pogaca.jpg" alt="Tepside Sıcak Susamlı Poğaça ve Çörekler" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">Taze Poğaça ve Çörekler</div>
+            <div class="gallery-sub">Günün Her Saati Dumanı Üstünde</div>
+          </div>
+        </div>
+
+        <div class="gallery-item glass-card-3d gallery-item-hidden">
+          <img src="images/galeri_tezgah_simitler.jpg" alt="Sıcak Taş Fırın Simitleri & Poğaça Tezgahı" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">Sıcak Fırın & Simit Tezgahı</div>
+            <div class="gallery-sub">Günlük Taze Pişen Simit ve Poğaçalar</div>
+          </div>
+        </div>
+
+        <div class="gallery-item glass-card-3d gallery-item-hidden">
+          <img src="images/galeri_kombe_reyonu.jpg" alt="Geleneksel Hatay Kömbesi & Kurabiye Reyonu" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">Geleneksel Kömbe Reyonu</div>
+            <div class="gallery-sub">Özel Baharatlı Hatay Kömbeleri</div>
+          </div>
+        </div>
+
+        <div class="gallery-item glass-card-3d gallery-item-hidden">
+          <img src="images/galeri_gozleme_tezgahi.jpg" alt="El Açması Sıcak Hatay Gözlemesi" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">El Açması Sıcak Gözleme</div>
+            <div class="gallery-sub">Taze Hazırlanan Gözleme Çeşitleri</div>
+          </div>
+        </div>
+
+        <div class="gallery-item glass-card-3d gallery-item-hidden">
+          <img src="images/galeri_taze_sandvicler.jpg" alt="Taze Hazırlanmış Fırın Sandviçleri" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">Taze Fırın Sandviçleri</div>
+            <div class="gallery-sub">Doyurucu & Günlük Taze Malzemeler</div>
+          </div>
+        </div>
+
+        <div class="gallery-item glass-card-3d gallery-item-hidden">
+          <img src="images/galeri_reklam_vitrin.jpg" alt="Simit, Taze Lezzetler & Demli Çay" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">Taze Lezzetler & Demli Çay</div>
+            <div class="gallery-sub">Sıcacık Bir Mola Durağı</div>
+          </div>
+        </div>
+
+        <div class="gallery-item glass-card-3d gallery-item-hidden">
+          <img src="images/simidin_kalbi_neon.jpg" alt="Simidin Kalbi Neon Tabela" loading="lazy" decoding="async">
+          <div class="gallery-overlay">
+            <div class="gallery-caption">Simidin Kalbi Belen</div>
+            <div class="gallery-sub">Gece Şıklığı & Neon Işıkları</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-toggle-wrap">
+        <button id="btn-toggle-gallery" class="btn-primary-3d" style="padding: 14px 28px; font-size: 1rem; border-radius: 50px;">
+          <i class="fa-solid fa-images"></i> <span>Daha Fazla Fotoğraf Göster (13 Fotoğraf)</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOMER REVIEWS SECTION (4.3 STARS 515+ REVIEWS) -->
+  <section id="yorumlar">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge"><i class="fa-solid fa-comments"></i> Müşteri Deneyimleri</span>
+        <h2 class="section-title">Gerçek Ziyaretçi Değerlendirmeleri</h2>
+        <p class="section-subtitle">Google Haritalar üzerindeki 515+ gerçek müşterimizin puanlaması ve görüşleri.</p>
+      </div>
+
+      <div class="rating-overview-card glass-card-3d">
+        <div class="rating-big-score">
+          <div class="score-num">4.3</div>
+          <div>
+            <div class="score-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <strong style="display:block; font-size:1.1rem;">515 Gerçek Müşteri Yorumu</strong>
+            <small style="color:var(--text-muted);">Google Haritalar Doğrulanmış Puanı</small>
+          </div>
+        </div>
+
+        <div>
+          <a href="https://maps.google.com/?q=Belen+Simit+Sar%C4%B1%C4%B1+Kahvalt%C4%B1,+Muhlisali,+E91,+31350+Belen/Hatay" target="_blank" rel="noopener" class="btn-primary-3d">
+            <i class="fa-solid fa-pen-to-square"></i> Google'da Yorum Yaz
+          </a>
+        </div>
+      </div>
+
+      <div class="reviews-grid" id="reviews-container">
+
+        <!-- Review 1 -->
+        <div class="glass-card-3d review-card">
+          <div class="review-user">
+            <div class="avatar-initial">M</div>
+            <div>
+              <div class="user-name">Mehmet Salih K.</div>
+              <div class="user-meta">Google Haritalar · Yerel Rehber</div>
+            </div>
+          </div>
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">
+            "Hatay - İskenderun yolunda E-5 üzerinde her geçtiğimizde mutlaka uğradığımız favori durağımız. 7/24 açık olması yolcular için büyük nimet. Gece 2'de bile sıcacık dumanı üstünde mercimek çorbası ve taş fırından yeni çıkmış simit bulabiliyorsunuz. Çayları her zaman taze."
+          </p>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="glass-card-3d review-card">
+          <div class="review-user">
+            <div class="avatar-initial">A</div>
+            <div>
+              <div class="user-name">Ayşe B.</div>
+              <div class="user-meta">Google Haritalar · 5 Yıldız</div>
+            </div>
+          </div>
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">
+            "Simitleri tek kelimeyle efsane! Bol susamlı ve çıtır çıtır. Yanında aldığımız el açması sıcak gözleme ve poğaçalar da harikaydı. Açık hava masalarında yol yorgunluğunu atmak çok iyi geldi. Fiyatlar da gayet makul."
+          </p>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="glass-card-3d review-card">
+          <div class="review-user">
+            <div class="avatar-initial">S</div>
+            <div>
+              <div class="user-name">Serdar Ö.</div>
+              <div class="user-meta">Google Haritalar · Yerel Rehber</div>
+            </div>
+          </div>
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">
+            "Döneri ve çorbaları çok başarılı. Özellikle soslu döner dürümü çok lezzetliydi, porsiyonlar doyurucu. Çalışan arkadaşlar güler yüzlü ve servis oldukça hızlı. Belen'den geçen herkese tavsiye ederim."
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION & CONTACT SECTION -->
+  <section id="iletisim">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge"><i class="fa-solid fa-map-location-dot"></i> Konum ve Ulaşım</span>
+        <h2 class="section-title">Bizimle İletişime Geçin & Ziyaret Edin</h2>
+        <p class="section-subtitle">Hatay Belen E91 karayolu üzerindeki kolay ulaşılabilir konumumuzdayız.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-list">
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <div class="info-title">Adres Bilgisi</div>
+              <div class="info-val">Belen E-5 Karayolu Üzeri Muhlisali Mahallesi, Mareşal Çakmak Caddesi No:12 BELEN/HATAY</div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <div class="info-title">Telefon Numarası</div>
+              <div class="info-val"><a href="tel:05354077567" style="color:#fff; text-decoration:none;">0535 407 75 67</a></div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <div class="info-title">Çalışma Saatleri</div>
+              <div class="info-val">7/24 Açık (Gece & Gündüz Kesintisiz)</div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-tags"></i></div>
+            <div>
+              <div class="info-title">Kişi Başı Fiyat</div>
+              <div class="info-val">₺1 – ₺200 (Uygun Fiyat Garantisi)</div>
+            </div>
+          </div>
+
+          <div style="display:flex; gap:16px; margin-top:10px;">
+            <a href="https://maps.google.com/?q=Belen+Simit+Sar%C4%B1%C4%B1+Kahvalt%C4%B1,+Muhlisali,+E91,+31350+Belen/Hatay" target="_blank" class="btn-primary-3d" style="flex:1; justify-content:center;">
+              <i class="fa-solid fa-diamond-turn-right"></i> Yol Tarifi (Google Maps)
+            </a>
+            <a href="https://wa.me/905354077567" target="_blank" class="btn-secondary-3d" style="border-color:#2ecc71; color:#2ecc71;">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+
+        </div>
+
+        <div class="map-container-3d">
+          <iframe 
+            src="https://maps.google.com/maps?q=Belen+Simit+Sar%C4%B1%C4%B1+Kahvalt%C4%B1,+Muhlisali,+E91,+31350+Belen/Hatay&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Belen Simit Sarayı Harita Konumu">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <div class="logo-icon-3d"><img src="images/logo_simit.svg" alt="Belen Simit Sarayı Logo"></div>
+            <div class="brand-text-wrap">
+              <span class="brand-name">Belen Simit Sarayı</span>
+              <span class="brand-tag">🥨 SİMİDİN KALBİ BELEN 🥨</span>
+            </div>
+          </div>
+          <p>🥨 Simidin Kalbi Belen 🥨 - Simit, Kömbe ve Unlu Mamülleri ile 7/24 taze taş fırın lezzetleri, çorbalar, döner ve açık hava keyfi.</p>
+        </div>
+
+        <div>
+          <h4 style="color:#fff; margin-bottom:16px; font-size:1.1rem;">Hızlı Bağlantılar</h4>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:10px; font-size:0.9rem;">
+            <li><a href="#anasayfa" style="color:var(--text-muted); text-decoration:none;">Ana Sayfa</a></li>
+            <li><a href="#hizmetler" style="color:var(--text-muted); text-decoration:none;">Özelliklerimiz</a></li>
+            <li><a href="#menu" style="color:var(--text-muted); text-decoration:none;">Menü</a></li>
+            <li><a href="#yorumlar" style="color:var(--text-muted); text-decoration:none;">Müşteri Yorumları</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 style="color:#fff; margin-bottom:16px; font-size:1.1rem;">İletişim & Konum</h4>
+          <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:10px;">
+            <i class="fa-solid fa-location-dot" style="color:var(--primary-gold);"></i> Belen E-5 Karayolu Üzeri Muhlisali Mahallesi, Mareşal Çakmak Caddesi No:12 BELEN/HATAY
+          </p>
+          <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:10px;">
+            <i class="fa-solid fa-phone" style="color:var(--primary-gold);"></i> 0535 407 75 67
+          </p>
+          <p style="color:var(--text-muted); font-size:0.9rem;">
+            <i class="fa-solid fa-clock" style="color:var(--primary-gold);"></i> 7/24 Açık (Gece & Gündüz Kesintisiz)
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 Belen Simit Sarayı Kahvaltı. Tüm hakları saklıdır. Hatay / Belen.
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: LIGHTBOX PHOTO VIEWER -->
+  <div class="modal-backdrop" id="lightbox-modal">
+    <div class="modal-content-box" style="max-width:900px; padding:16px; background:transparent; border:none; box-shadow:none;">
+      <button class="modal-close-btn" id="btn-close-lightbox" style="top:-10px; right:-10px;">&times;</button>
+      <img id="lightbox-img" src="" alt="Büyütülmüş Fotoğraf" style="width:100%; height:auto; max-height:80vh; object-fit:contain; border-radius:var(--radius-lg); border:2px solid var(--glass-border-glow); box-shadow:0 0 50px rgba(0,0,0,0.9);">
+    </div>
+  </div>
+
+  <!-- MODAL: TABLE QR CODE -->
+  <div class="modal-backdrop" id="qr-modal">
+    <div class="modal-content-box" style="max-width: 480px; text-align: center;">
+      <button class="modal-close-btn" id="btn-close-qr-modal">&times;</button>
+      <h3 style="font-size: 1.5rem; margin-bottom: 6px; color: var(--primary-glow);"><i class="fa-solid fa-qrcode"></i> Masa QR Menüsü</h3>
+      <p style="font-size: 0.85rem; color: var(--text-sub); margin-bottom: 16px;">Müşterileriniz masadaki bu karekodu telefonlarıyla okutarak menüye anında ulaşabilir.</p>
+      
+      <div style="background: #ffffff; padding: 14px; border-radius: var(--radius-lg); border: 3px solid var(--primary-gold); display: inline-block; margin-bottom: 18px; box-shadow: 0 0 30px rgba(243, 156, 18, 0.45);">
+        <img src="images/QR_BelenSimitSarayi_Masa_Menusu.png" alt="Belen Simit Sarayı Masa QR Kodu" style="max-width: 240px; width: 100%; height: auto; display: block; border-radius: 6px;">
+      </div>
+
+      <div style="display: flex; gap: 10px; justify-content: center;">
+        <a href="images/QR_BelenSimitSarayi_Masa_Menusu.png" download="BelenSimitSarayi_Masa_QR_Kodu.png" class="btn-primary-3d" style="flex: 1; justify-content: center; font-size: 0.9rem;">
+          <i class="fa-solid fa-download"></i> Karekodu İndir
+        </a>
+        <a href="menu.html" target="_blank" class="btn-secondary-3d" style="flex: 1; justify-content: center; font-size: 0.9rem;">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> Menüyü Aç
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom JavaScript File -->
+  <script src="script.js"></script>
+
+</body>
+</html>
